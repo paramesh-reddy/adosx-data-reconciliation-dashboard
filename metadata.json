@@ -1,0 +1,6 @@
+{
+  "name": "ADOSX Data Reconciliation Dashboard",
+  "description": "Tenant-isolated reconciliation dashboard comparing System A records against System B entries across organization locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
